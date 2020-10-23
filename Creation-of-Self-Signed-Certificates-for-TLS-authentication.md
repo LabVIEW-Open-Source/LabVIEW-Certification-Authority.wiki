@@ -13,5 +13,5 @@ Any help adapting for MacOS or Linux would be appreciated.
 Installation:
 * Download this project's package from Github's release page or from the VIPM Community repository
 * After the VI Package is installed, you should find a folder named "LabVIEW Open Source Project" under the <LabVIEW Data> folder
-* Download the version of CFSSL that corresponds to your system, and copy the cfssl.exe file under "<LabVIEW Data>/LabVIEW Open Source Project/cfssl" folder
+* Download the version of CFSSL that corresponds to your system, and copy the cfssl.exe file under "<LabVIEW Data>/LabVIEW Open Source Project/cfssl" folder (https://github.com/cloudflare/cfssl/releases)
 * Run the Self-Signed Certificate Management App from the Tools menu (under LabVIEW Open Source Project)
