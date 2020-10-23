@@ -12,3 +12,5 @@ A typical use case for LabVIEW developers is to have a bunch of compactRIOs, for
 4- Generate a root certificate (and reuse it to generate server certificates and keys later on)
 5- Provide a common name and hostnames for each of your servers. 
 6- The utility will generate the chain of trusted certificates to use with your server-client architecture
+
+
